@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Wireshark captures
+*.pcap
+*.pcapng
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PDF files (optional - remove this line if you want to include PDFs)
+*.pdf
+
+# Byte-compiled / optimized / DLL files
+*.dll
+*.exe
+*.o
+*.a
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
